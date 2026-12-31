@@ -30,7 +30,6 @@ body{
 a{color:var(--accent);text-decoration:none;}
 a:hover{text-decoration:underline;}
 
-/* ---------- 导航 ---------- */
 nav{
   position:sticky;top:0;z-index:50;height:var(--nav-h);
   background:rgba(255,255,255,.92);backdrop-filter:blur(8px);
@@ -42,13 +41,11 @@ nav .brand{font-weight:700;font-size:14px;color:var(--ink);letter-spacing:.04em;
 nav a.nav{font-size:13.5px;color:var(--ink-2);}
 nav a.nav:hover{color:var(--accent);text-decoration:none;}
 
-/* ---------- 通用容器 ---------- */
 .wrap{max-width:880px;margin:0 auto;padding:0 22px;}
 section{padding:44px 0 8px;}
 .sec-title{font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--accent);margin-bottom:16px;}
 .sec-note{font-size:12.5px;color:var(--muted);margin:-10px 0 18px;}
 
-/* ---------- 头图 ---------- */
 header.hero{
   background:linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
   border-bottom:1px solid var(--line);
@@ -68,22 +65,20 @@ h1 small{font-size:13px;font-weight:400;color:var(--muted);letter-spacing:.03em;
 .affil{margin-top:10px;color:var(--ink-2);font-size:14.5px;}
 .affil .sep{color:var(--line);margin:0 8px;}
 .tagline{margin-top:14px;font-size:14.5px;color:var(--muted);max-width:560px;}
+.hint{margin-top:10px;font-size:13px;color:var(--accent);}
+.hint:before{content:"◆ ";font-size:10px;}
 
-/* 统计 */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px;}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;}
 .stat b{display:block;font-size:22px;font-weight:800;line-height:1.3;}
 .stat span{font-size:12px;color:var(--muted);}
 
-/* ---------- 关键词 ---------- */
 .chips{display:flex;flex-wrap:wrap;gap:8px;}
 .chip{font-size:12.5px;color:var(--ink-2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;}
 .chip.on{color:var(--accent);background:var(--accent-soft);border-color:transparent;}
 
-/* ---------- 正文 ---------- */
 .about p{font-size:15px;color:var(--ink-2);max-width:760px;}
 
-/* ---------- 卡片 ---------- */
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
 .card{
   background:var(--card);border:1px solid var(--line);border-radius:14px;
@@ -98,15 +93,11 @@ h1 small{font-size:13px;font-weight:400;color:var(--muted);letter-spacing:.03em;
 .card p{font-size:13.5px;color:var(--ink-2);}
 .card .meta{font-size:12px;color:var(--muted);margin-top:auto;padding-top:6px;}
 .card.wide{grid-column:1/-1;}
+.sub{margin-top:10px;padding:12px 14px;border-left:2px solid var(--accent-soft);background:#fbfcfd;border-radius:0 8px 8px 0;}
+.sub .sub-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;}
+.sub h4{font-size:14px;font-weight:600;line-height:1.45;}
+.sub p{font-size:13px;color:var(--ink-2);margin-top:4px;}
 
-/* ---------- 时间线 ---------- */
-.tl{list-style:none;position:relative;padding-left:18px;}
-.tl:before{content:"";position:absolute;left:4px;top:6px;bottom:6px;width:1px;background:var(--line);}
-.tl li{position:relative;padding:0 0 16px 14px;font-size:14px;color:var(--ink-2);}
-.tl li:before{content:"";position:absolute;left:-1px;top:9px;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--bg);}
-.tl time{display:inline-block;min-width:64px;font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;margin-right:8px;}
-
-/* ---------- 联系方式 ---------- */
 .contact{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
 .contact .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;}
 .contact .k{font-size:12px;color:var(--muted);margin-bottom:4px;}
@@ -130,7 +121,6 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;colo
   <span class="brand">马事成</span>
   <a class="nav" href="#about">简介</a>
   <a class="nav" href="#work">工作</a>
-  <a class="nav" href="#timeline">时间线</a>
   <a class="nav" href="#contact">联系</a>
 </nav>
 
@@ -144,6 +134,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;colo
           烟台大学 · 计算机与控制工程学院<span class="sep">|</span>自动化 2025级 本科生<span class="sep">|</span>法学双学位
         </div>
         <p class="tagline">关注资源受限系统里的智能与可靠性：卫星在轨故障诊断与分级恢复、有限试验预算下的工业回路投运决策、以及跨工况的轻量化故障诊断。</p>
+        <p class="hint">正在寻找本科阶段的联合培养 / 远程指导机会：在轨智能 · 形式化方法 · 轻量化诊断。</p>
       </div>
     </div>
 
@@ -182,22 +173,20 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;colo
     <p class="sec-note">在研、在写与已完成的工作，按方向归类。</p>
     <div class="cards">
 
-      <div class="card">
-        <div class="top"><h3>烟大一号 · 在轨 FDIR 原型</h3><span class="badge">在研</span></div>
-        <p>面向 8U 卫星的在轨故障诊断与分级恢复：故障注入、CRC/EWMA 监测与分级恢复状态机，纯 Python 标准库可运行。</p>
+      <div class="card wide">
+        <div class="top"><h3>烟大一号 · 在轨故障诊断与分级恢复（FDIR）</h3><span class="badge">在研</span></div>
+        <p>面向 8U 卫星的在轨故障诊断与分级恢复：故障注入、CRC/EWMA 监测与分级恢复状态机，纯 Python 标准库可运行。下方轻量化诊断是这条线上方法储备的一部分。</p>
         <div class="meta">卫星计算 · 在轨自主处置</div>
+        <div class="sub">
+          <div class="sub-head"><h4>子工作 · 跨域轴承故障诊断：注意力解耦知识蒸馏</h4><span class="badge gray">在研</span></div>
+          <p>面向跨工况、轻量化的轴承故障诊断，在 CWRU / PU / MFPT 上评估，PyTorch 实现；为星载端的轻量诊断方法做储备。</p>
+        </div>
       </div>
 
       <div class="card">
         <div class="top"><h3>试验预算受限的 PI 回路投运</h3><span class="badge">一作 · 待投稿</span></div>
         <p>每条回路只给 2–3 次闭环试验：死区时间比筛选 + 历史库起点 + 高斯过程期望改进；1000 条回路率定，S7-1200 硬件在环复现。</p>
         <div class="meta">过程控制 · 贝叶斯优化 · 硬件在环</div>
-      </div>
-
-      <div class="card">
-        <div class="top"><h3>跨域轴承故障诊断：注意力解耦知识蒸馏</h3><span class="badge">在研</span></div>
-        <p>面向跨工况、轻量化的轴承故障诊断，在 CWRU / PU / MFPT 上评估，PyTorch 实现。</p>
-        <div class="meta">知识蒸馏 · 跨域迁移</div>
       </div>
 
       <div class="card">
@@ -213,19 +202,6 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;colo
       </div>
 
     </div>
-  </div>
-</section>
-
-<section id="timeline">
-  <div class="wrap">
-    <div class="sec-title">时间线</div>
-    <ul class="tl">
-      <li><time>2025.09</time>入读烟台大学计算机与控制工程学院，自动化专业；同年起修读法学双学位。</li>
-      <li><time>2026.11</time>完成烟大一号在轨 FDIR 原型（故障注入 + 监测 + 分级恢复状态机）。</li>
-      <li><time>2026.12</time>完成 PI 回路投运论文与 S7-1200 硬件在环实验，整理投稿包。</li>
-      <li><time>2026.12</time>参加北大、清华两校名师讲堂（詹乃军教授报告）。</li>
-      <li><time>2027.01</time>计划提交折叠补妆镜实用新型专利申请。</li>
-    </ul>
   </div>
 </section>
 
