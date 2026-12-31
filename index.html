@@ -52,7 +52,7 @@ section{padding:44px 0 8px;}
 header.hero{
   background:linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
   border-bottom:1px solid var(--line);
-  padding:52px 0 36px;
+  padding:52px 0 40px;
 }
 .hero-grid{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap;}
 .photo{
@@ -70,11 +70,6 @@ h1 small{font-size:13px;font-weight:400;color:var(--muted);letter-spacing:.03em;
 .tagline{margin-top:14px;font-size:14.5px;color:var(--muted);max-width:560px;}
 .hint{margin-top:10px;font-size:13px;color:var(--accent);}
 .hint:before{content:"◆ ";font-size:10px;}
-
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px;}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;}
-.stat b{display:block;font-size:22px;font-weight:800;line-height:1.3;}
-.stat span{font-size:12px;color:var(--muted);}
 
 .chips{display:flex;flex-wrap:wrap;gap:8px;}
 .chip{font-size:12.5px;color:var(--ink-2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;}
@@ -107,20 +102,16 @@ h1 small{font-size:13px;font-weight:400;color:var(--muted);letter-spacing:.03em;
 .contact .v{font-size:14px;color:var(--ink);word-break:break-all;}
 
 footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:12.5px;text-align:center;}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;}
-.btn{display:inline-block;font-size:13px;font-weight:500;padding:8px 18px;border-radius:999px;border:1px solid var(--accent);transition:all .18s;}
-.btn.primary{background:var(--accent);color:#fff;}
-.btn.primary:hover{background:#195c58;text-decoration:none;}
-.btn.ghost{color:var(--accent);background:transparent;}
-.btn.ghost:hover{background:var(--accent-soft);text-decoration:none;}
+.hero-links{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:13.5px;}
+.hero-links .dot{color:var(--line);}
 .contact-note{margin-top:14px;font-size:13px;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:13px 16px;}
 .contact-note b{color:var(--ink-2);font-weight:600;}
 @media print{
-  nav,.hero-actions{display:none;}
+  nav{display:none;}
   body{background:#fff;font-size:12px;}
   header.hero{padding:24px 0 18px;}
   section{padding:20px 0 4px;}
-  .card,.stat,.contact .box,.contact-note{break-inside:avoid;box-shadow:none;}
+  .card,.contact .box,.contact-note{break-inside:avoid;box-shadow:none;}
   a{color:var(--ink);}
 }
 
@@ -128,7 +119,6 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;colo
   .hero-grid{flex-direction:column;gap:20px;}
   .hero-main{min-width:0;width:100%;}
   .photo{width:104px;height:139px;}
-  .stats{grid-template-columns:repeat(2,1fr);}
   .cards{grid-template-columns:1fr;}
   .contact{grid-template-columns:1fr;}
   h1{font-size:27px;}
@@ -158,18 +148,12 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;colo
         </div>
         <p class="tagline">关注资源受限系统里的智能与可靠性：跨工况的轻量化故障诊断、有限试验预算下的工业回路投运决策，以及卫星在轨故障诊断与分级恢复。</p>
         <p class="hint">希望争取本科毕业设计阶段的联合培养 / 远程指导机会：轻量化故障诊断 · 试验预算优化 · 形式化方法。</p>
-        <div class="hero-actions">
-          <a class="btn primary" href="mailto:3903465462@qq.com">发邮件交流</a>
-          <a class="btn ghost" href="https://orcid.org/0009-0001-1821-7529" target="_blank" rel="noopener">ORCID 主页</a>
-        </div>
+        <p class="hero-links">
+          <a href="mailto:3903465462@qq.com">3903465462@qq.com</a>
+          <span class="dot">·</span>
+          <a href="https://orcid.org/0009-0001-1821-7529" target="_blank" rel="noopener">ORCID 0009-0001-1821-7529</a>
+        </p>
       </div>
-    </div>
-
-    <div class="stats">
-      <div class="stat"><b>2</b><span>一作论文（1 待投 · 1 在研）</span></div>
-      <div class="stat"><b>1</b><span>在轨 FDIR 原型（支线）</span></div>
-      <div class="stat"><b>1</b><span>实用新型专利（准备中）</span></div>
-      <div class="stat"><b>1</b><span>S7-1200 硬件在环平台</span></div>
     </div>
   </div>
 </header>
