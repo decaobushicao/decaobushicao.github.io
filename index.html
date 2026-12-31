@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>马事成 · 个人主页</title>
+<meta name="description" content="马事成，烟台大学计算机与控制工程学院自动化2025级本科生：在轨故障诊断（FDIR）、PI 回路投运、轻量化故障诊断。">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@600;700&display=swap">
 <style>
 :root{
@@ -52,12 +53,12 @@ header.hero{
   padding:52px 0 36px;
 }
 .hero-grid{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap;}
-.monogram{
-  width:104px;height:104px;flex:none;border-radius:18px;
-  background:var(--ink);color:#fff;
-  display:flex;align-items:center;justify-content:center;
-  font-family:"Noto Serif SC",serif;font-size:46px;font-weight:700;
-  box-shadow:0 8px 24px rgba(22,32,42,.16);
+.photo{
+  width:112px;height:149px;flex:none;border-radius:14px;
+  object-fit:cover;object-position:top center;
+  border:1px solid var(--line);
+  box-shadow:0 8px 24px rgba(22,32,42,.14);
+  background:#fff;
 }
 .hero-main{flex:1;min-width:260px;}
 h1{font-size:34px;font-weight:900;letter-spacing:.02em;line-height:1.2;}
@@ -127,7 +128,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;colo
 <header class="hero">
   <div class="wrap">
     <div class="hero-grid">
-      <div class="monogram">马</div>
+      <img class="photo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OvfHbONswodE9wxpqTMcG7J0nrh" alt="马事成" width="112" height="149">
       <div class="hero-main">
         <h1>马事成<small>Shicheng Ma</small></h1>
         <div class="affil">
@@ -140,8 +141,8 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;colo
 
     <div class="stats">
       <div class="stat"><b>1</b><span>在轨 FDIR 原型</span></div>
-      <div class="stat"><b>1</b><span>一作论文待投稿</span></div>
-      <div class="stat"><b>1</b><span>实用新型专利准备中</span></div>
+      <div class="stat"><b>2</b><span>论文（1 待投 · 1 在研）</span></div>
+      <div class="stat"><b>1</b><span>实用新型专利（准备中）</span></div>
       <div class="stat"><b>1</b><span>S7-1200 硬件在环平台</span></div>
     </div>
   </div>
@@ -175,11 +176,11 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;colo
 
       <div class="card wide">
         <div class="top"><h3>烟大一号 · 在轨故障诊断与分级恢复（FDIR）</h3><span class="badge">在研</span></div>
-        <p>面向 8U 卫星的在轨故障诊断与分级恢复：故障注入、CRC/EWMA 监测与分级恢复状态机，纯 Python 标准库可运行。下方轻量化诊断是这条线上方法储备的一部分。</p>
+        <p>面向 8U 卫星的在轨故障诊断与分级恢复：故障注入、CRC/EWMA 监测与分级恢复状态机，纯 Python 标准库可运行。</p>
         <div class="meta">卫星计算 · 在轨自主处置</div>
         <div class="sub">
           <div class="sub-head"><h4>子工作 · 跨域轴承故障诊断：注意力解耦知识蒸馏</h4><span class="badge gray">在研</span></div>
-          <p>面向跨工况、轻量化的轴承故障诊断，在 CWRU / PU / MFPT 上评估，PyTorch 实现；为星载端的轻量诊断方法做储备。</p>
+          <p>面向跨工况、轻量化的轴承故障诊断，在 CWRU / PU / MFPT 上评估，PyTorch 实现；作为星载端轻量诊断的方法储备。</p>
         </div>
       </div>
 
